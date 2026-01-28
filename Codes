@@ -1,0 +1,2 @@
+1) Panel and wings Installation commands :
+bash <(curl -s https://pterodactyl-installer.se/)
